@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simulación de Red</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/cytoscape@3.22.0/dist/cytoscape.min.js"></script>
+</head>
+<body>
+  <div class="container">
+    <h1>Simulación de Construcción de Red</h1>
+    <form id="network-form">
+      <label for="routers">Número de Routers:</label>
+      <input type="number" id="routers" name="routers" min="1" required>
+      
+      <label for="switches">Número de Switches:</label>
+      <input type="number" id="switches" name="switches" min="1" required>
+      
+      <label for="devices">Número de Dispositivos (PCs, Servidores):</label>
+      <input type="number" id="devices" name="devices" min="1" required>
+      
+      <button type="submit">Generar Red</button>
+    </form>
+    
+    <div id="network-visualization"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
